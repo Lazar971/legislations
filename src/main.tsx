@@ -5,6 +5,7 @@ import App from './App.tsx';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { Layout } from './components/Layout.tsx';
 import { createTheme, ThemeProvider } from '@mui/material';
+import { BrowserRouter } from 'react-router';
 
 const queryClient = new QueryClient();
 const theme = createTheme({
@@ -15,12 +16,14 @@ const theme = createTheme({
 
 createRoot(document.getElementById('root')!).render(
 	<StrictMode>
-		<QueryClientProvider client={queryClient}>
-			<ThemeProvider theme={theme}>
-				<Layout>
-					<App />
-				</Layout>
-			</ThemeProvider>
-		</QueryClientProvider>
+		<BrowserRouter>
+			<QueryClientProvider client={queryClient}>
+				<ThemeProvider theme={theme}>
+					<Layout>
+						<App />
+					</Layout>
+				</ThemeProvider>
+			</QueryClientProvider>
+		</BrowserRouter>
 	</StrictMode>
 );

@@ -12,6 +12,10 @@ export interface Legislation {
 	bill: Bill;
 }
 
+export const BILL_STATUSES = ['Current', 'Withdrawn', 'Enacted', 'Rejected', 'Defeated', 'Lapsed'] as const;
+
+export type BillStatus = typeof BILL_STATUSES[number];
+
 export interface Bill {
 	billNo: string;
 	billYear: string;
@@ -19,7 +23,7 @@ export interface Bill {
 	billTypeURI: string;
 	shortTitleEn: string;
 	shortTitleGa: string;
-	status: string;
+	status: BillStatus;
 	sponsors: SponsorResult[];
 	longTitleEn: string;
 	longTitleGa: string;

@@ -1,9 +1,27 @@
 import type { Bill } from '../types/legislations.ts';
-import { Table, TableBody, TableCell, TableContainer, TableHead, TableRow } from '@mui/material';
+import {
+	Table,
+	TableBody,
+	TableCell,
+	TableContainer,
+	TableFooter,
+	TableHead,
+	TablePagination,
+	TableRow
+} from '@mui/material';
 
 interface Props {
 	bills: Bill[];
+	pagination?: {
+		size: number,
+		page: number,
+		onSizeChange?: (pageSize: number) => void,
+		onPageChange?: (pageSize: number) => void,
+		count: number
+	};
 }
+
+const SIZE_OPTIONS = [10, 20, 50];
 
 export function BIllsTable(props: Props) {
 
@@ -34,6 +52,24 @@ export function BIllsTable(props: Props) {
 						})
 					}
 				</TableBody>
+				{
+					props.pagination && (
+						<TableFooter>
+							<TableRow>
+								<TablePagination rowsPerPageOptions={SIZE_OPTIONS} count={props.pagination.count}
+												 page={props.pagination.page}
+												 rowsPerPage={props.pagination.size}
+												 onPageChange={(_, page) => {
+													 props.pagination?.onPageChange?.(page);
+												 }}
+												 onRowsPerPageChange={(event) => {
+													 props.pagination?.onSizeChange?.(parseInt(event.target.value, 10));
+												 }}
+								/>
+							</TableRow>
+						</TableFooter>
+					)
+				}
 			</Table>
 		</TableContainer>
 	);
