@@ -111,7 +111,7 @@ function FavoriteButton(props: FavoriteButtonProps) {
 
 	return (
 		<Tooltip title={billIsContained ? 'un-favorite' : 'Favorite'}>
-			<IconButton onClick={onChangeStatus}>
+			<IconButton role='favorite-button' onClick={onChangeStatus}>
 				{
 					billIsContained && <FavoriteIcon />
 				}

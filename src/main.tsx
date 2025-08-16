@@ -18,15 +18,15 @@ const theme = createTheme({
 createRoot(document.getElementById('root')!).render(
 	<StrictMode>
 		<BrowserRouter>
-			<FavoriteBillsProvider>
-				<QueryClientProvider client={queryClient}>
+			<QueryClientProvider client={queryClient}>
+				<FavoriteBillsProvider>
 					<ThemeProvider theme={theme}>
 						<Layout>
 							<App />
 						</Layout>
 					</ThemeProvider>
-				</QueryClientProvider>
-			</FavoriteBillsProvider>
+				</FavoriteBillsProvider>
+			</QueryClientProvider>
 		</BrowserRouter>
 	</StrictMode>
 );

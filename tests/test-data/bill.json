@@ -1,0 +1,607 @@
+{
+  "act": {
+    "actNo": "3",
+    "actYear": "2025",
+    "dateSigned": "2025-04-15",
+    "longTitleEn": "<p>Act to amend the Financial Services and Pensions Ombudsman Act 2017; to make provision regarding the calculation of expenses incurred by the Ombudsman in the performance of his or her functions; to provide for the appointment of additional persons to act as Ombudsman; to make further provision for the conduct of investigations; to provide for certain other consequential amendments; and to provide for related matters.<\/p>\n",
+    "longTitleGa": "<p>Acht do leas\u00fa Acht an Ombudsman Seirbh\u00eds\u00ed Airgeadais agus Pinsean, 2017; do dh\u00e9anamh socr\u00fa maidir le caiteachais arna dtabh\u00fa ag an Ombudsman i gcomhl\u00edonadh a fheidhmeanna n\u00f3 a feidhmeanna a r\u00edomh; do dh\u00e9anamh socr\u00fa maidir le daoine breise a cheapadh chun gn\u00edomh\u00fa mar Ombudsman; do dh\u00e9anamh socr\u00fa breise maidir le himscr\u00faduithe a sheoladh; do dh\u00e9anamh socr\u00fa maidir le leasuithe iarmhartacha \u00e1irithe eile; agus do dh\u00e9anamh socr\u00fa i dtaobh nithe gaolmhara.<\/p>\n",
+    "shortTitleEn": "Financial Services and Pensions Ombudsman (Amendment) Act 2025",
+    "shortTitleGa": "Acht an Ombudsman Seirbh\u00eds\u00ed Airgeadais agus Pinsean (Leas\u00fa), 2025",
+    "statutebookURI": "http:\/\/www.irishstatutebook.ie\/eli\/2025\/act\/3",
+    "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/act\/2025\/3"
+  },
+  "amendmentLists": [
+    {
+      "amendmentList": {
+        "amendmentTypeUri": {
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/amendment-type\/numberedList"
+        },
+        "chamber": {
+          "showAs": "Seanad",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/seanad"
+        },
+        "date": "2025-04-01",
+        "formats": {
+          "pdf": {
+            "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/seanad\/3\/amendment\/numberedList\/eng\/b97a23d-scnl.pdf"
+          },
+          "xml": null
+        },
+        "showAs": "Numbered List [Seanad]",
+        "stage": {
+          "showAs": "Committee Stage",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/seanad\/3"
+        },
+        "stageNo": "3"
+      }
+    },
+    {
+      "amendmentList": {
+        "amendmentTypeUri": {
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/amendment-type\/numberedList"
+        },
+        "chamber": {
+          "showAs": "Dail",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/dail"
+        },
+        "date": "2025-03-04",
+        "formats": {
+          "pdf": {
+            "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/dail\/3\/amendment\/numberedList\/eng\/b9723d-dcnl.pdf"
+          },
+          "xml": null
+        },
+        "showAs": "Numbered List [D\u00e1il]",
+        "stage": {
+          "showAs": "Committee Stage",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/dail\/3"
+        },
+        "stageNo": "3"
+      }
+    }
+  ],
+  "billNo": "97",
+  "billType": "Public",
+  "billTypeURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-type\/public",
+  "billYear": "2023",
+  "debates": [
+    {
+      "chamber": {
+        "showAs": "Seanad \u00c9ireann",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/seanad"
+      },
+      "date": "2025-04-10",
+      "debateSectionId": "dbsect_9",
+      "showAs": "Financial Services and Pensions Ombudsman (Amendment) Bill 2023: Report and Final Stages",
+      "uri": "https:\/\/data.oireachtas.ie\/akn\/ie\/debateRecord\/seanad\/2025-04-10\/debate\/main"
+    },
+    {
+      "chamber": {
+        "showAs": "Seanad \u00c9ireann",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/seanad"
+      },
+      "date": "2025-04-01",
+      "debateSectionId": "dbsect_11",
+      "showAs": "Financial Services and Pensions Ombudsman (Amendment) Bill 2023: Committee Stage",
+      "uri": "https:\/\/data.oireachtas.ie\/akn\/ie\/debateRecord\/seanad\/2025-04-01\/debate\/main"
+    },
+    {
+      "chamber": {
+        "showAs": "Seanad \u00c9ireann",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/seanad"
+      },
+      "date": "2025-03-26",
+      "debateSectionId": "dbsect_8",
+      "showAs": "Financial Services and Pensions Ombudsman (Amendment) Bill 2023: Second Stage",
+      "uri": "https:\/\/data.oireachtas.ie\/akn\/ie\/debateRecord\/seanad\/2025-03-26\/debate\/main"
+    },
+    {
+      "chamber": {
+        "showAs": "D\u00e1il \u00c9ireann",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/dail"
+      },
+      "date": "2025-03-05",
+      "debateSectionId": "dbsect_13",
+      "showAs": "Financial Services and Pensions Ombudsman (Amendment) Bill 2023: Committee and Remaining Stages",
+      "uri": "https:\/\/data.oireachtas.ie\/akn\/ie\/debateRecord\/dail\/2025-03-05\/debate\/main"
+    },
+    {
+      "chamber": {
+        "showAs": "D\u00e1il \u00c9ireann",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/dail"
+      },
+      "date": "2024-02-08",
+      "debateSectionId": "dbsect_30",
+      "showAs": "Financial Services and Pensions Ombudsman (Amendment) Bill 2023: Second Stage",
+      "uri": "https:\/\/data.oireachtas.ie\/akn\/ie\/debateRecord\/dail\/2024-02-08\/debate\/main"
+    },
+    {
+      "chamber": {
+        "showAs": "D\u00e1il \u00c9ireann",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/dail"
+      },
+      "date": "2024-02-08",
+      "debateSectionId": "dbsect_31",
+      "showAs": "Financial Services and Pensions Ombudsman (Amendment) Bill 2023: Referral to Select Committee",
+      "uri": "https:\/\/data.oireachtas.ie\/akn\/ie\/debateRecord\/dail\/2024-02-08\/debate\/main"
+    }
+  ],
+  "events": [
+    {
+      "event": {
+        "chamber": {
+          "chamberCode": "dail",
+          "showAs": "D\u00e1il \u00c9ireann",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/dail"
+        },
+        "dates": [
+          {
+            "date": "2023-12-19"
+          },
+          {
+            "date": "2025-02-05"
+          },
+          {
+            "date": "2025-04-15"
+          }
+        ],
+        "eventURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-event\/published",
+        "showAs": "Published",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/published"
+      }
+    },
+    {
+      "event": {
+        "chamber": {
+          "chamberCode": "dail",
+          "showAs": "D\u00e1il \u00c9ireann",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/dail"
+        },
+        "dates": [
+          {
+            "date": "2024-11-08"
+          }
+        ],
+        "eventURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-event\/bill-lapsed",
+        "showAs": "Bill Lapsed",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/bill-lapsed"
+      }
+    },
+    {
+      "event": {
+        "chamber": null,
+        "dates": [
+          {
+            "date": "2025-04-15"
+          }
+        ],
+        "eventURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-event\/enacted",
+        "showAs": "Enacted",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/enacted"
+      }
+    }
+  ],
+  "lastUpdated": "2025-04-24T15:49:43.440000+00:00",
+  "longTitleEn": "<p>Bill entitled an Act to amend the Financial Services and Pensions Ombudsman Act 2017; to make provision regarding the calculation of expenses incurred by the Ombudsman in the performance of his or her functions; to provide for the appointment of additional persons to act as Ombudsman; to make further provision for the conduct of investigations; to provide for certain other consequential amendments; and to provide for related matters.<\/p>\n",
+  "longTitleGa": "<p>Bille d\u00e1 ngairtear Acht do leas\u00fa Acht an Ombudsman Seirbh\u00eds\u00ed Airgeadais agus Pinsean, 2017; do dh\u00e9anamh socr\u00fa maidir le caiteachais arna dtabh\u00fa ag an Ombudsman i gcomhl\u00edonadh a fheidhmeanna n\u00f3 a feidhmeanna a r\u00edomh; do dh\u00e9anamh socr\u00fa maidir le daoine breise a cheapadh chun gn\u00edomh\u00fa mar Ombudsman; do dh\u00e9anamh socr\u00fa breise maidir le himscr\u00faduithe a sheoladh; do dh\u00e9anamh socr\u00fa maidir le leasuithe iarmhartacha \u00e1irithe eile; agus do dh\u00e9anamh socr\u00fa i dtaobh nithe gaolmhara.<\/p>\n",
+  "method": "Presented",
+  "methodURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-method\/presented",
+  "mostRecentStage": {
+    "event": {
+      "chamber": null,
+      "dates": [
+        {
+          "date": "2025-04-15"
+        }
+      ],
+      "house": null,
+      "progressStage": 10,
+      "showAs": "Enacted",
+      "stageCompleted": true,
+      "stageOutcome": "Enacted",
+      "stageURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-stage\/enacted",
+      "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/stage\/oireachtas\/enacted"
+    }
+  },
+  "originHouse": {
+    "showAs": "D\u00e1il \u00c9ireann",
+    "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/dail"
+  },
+  "originHouseURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/dail",
+  "relatedDocs": [
+    {
+      "relatedDoc": {
+        "date": "2024-04-23",
+        "docType": "digest",
+        "formats": {
+          "pdf": {
+            "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/eng\/digest\/lrsdigestfspoamt.pdf"
+          },
+          "xml": null
+        },
+        "lang": "eng",
+        "showAs": "Bill Digest",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/eng\/digest"
+      }
+    },
+    {
+      "relatedDoc": {
+        "date": "2024-02-08",
+        "docType": "gluais",
+        "formats": {
+          "pdf": {
+            "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/mul\/gluais\/gluais-02-2024-bille-an-ombudsman-seirbhisi-airgeadais-agus-pinsean-leasu-2023.pdf"
+          },
+          "xml": null
+        },
+        "lang": "mul",
+        "showAs": "Glossary\/Gluais",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/mul\/gluais"
+      }
+    },
+    {
+      "relatedDoc": {
+        "date": "2023-12-19",
+        "docType": "memo",
+        "formats": {
+          "pdf": {
+            "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/eng\/memo\/b9723d-memo.pdf"
+          },
+          "xml": null
+        },
+        "lang": "eng",
+        "showAs": "Explanatory Memorandum",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/eng\/memo"
+      }
+    }
+  ],
+  "shortTitleEn": "Financial Services and Pensions Ombudsman (Amendment) Bill 2023",
+  "shortTitleGa": "Bille an Ombudsman Seirbh\u00eds\u00ed Airgeadais agus Pinsean (Leas\u00fa), 2023",
+  "source": "Government",
+  "sourceURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-source\/government",
+  "sponsors": [
+    {
+      "sponsor": {
+        "as": {
+          "showAs": "Minister for Finance",
+          "uri": null
+        },
+        "by": {
+          "showAs": null,
+          "uri": null
+        },
+        "isPrimary": true
+      }
+    }
+  ],
+  "stages": [
+    {
+      "event": {
+        "chamber": {
+          "chamberCode": "dail",
+          "showAs": "D\u00e1il \u00c9ireann",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/dail"
+        },
+        "dates": [
+          {
+            "date": "2023-12-19"
+          },
+          {
+            "date": "2023-12-19"
+          }
+        ],
+        "house": {
+          "chamberCode": "dail",
+          "chamberType": "house",
+          "houseCode": "dail",
+          "houseNo": "33",
+          "showAs": "33rd D\u00e1il",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/house\/dail\/33"
+        },
+        "progressStage": 1,
+        "showAs": "First Stage",
+        "stageCompleted": true,
+        "stageOutcome": null,
+        "stageURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-stage\/1",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/stage\/dail\/1"
+      }
+    },
+    {
+      "event": {
+        "chamber": {
+          "chamberCode": "dail",
+          "showAs": "D\u00e1il \u00c9ireann",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/dail"
+        },
+        "dates": [
+          {
+            "date": "2023-12-19"
+          }
+        ],
+        "house": {
+          "chamberCode": "dail",
+          "chamberType": "house",
+          "houseCode": "dail",
+          "houseNo": "33",
+          "showAs": "33rd D\u00e1il",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/house\/dail\/33"
+        },
+        "progressStage": 2,
+        "showAs": "Second Stage",
+        "stageCompleted": true,
+        "stageOutcome": null,
+        "stageURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-stage\/2",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/stage\/dail\/2"
+      }
+    },
+    {
+      "event": {
+        "chamber": {
+          "chamberCode": "dail",
+          "showAs": "D\u00e1il \u00c9ireann",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/dail"
+        },
+        "dates": [
+          {
+            "date": "2025-03-05"
+          },
+          {
+            "date": "2025-03-05"
+          },
+          {
+            "date": "2025-03-05"
+          }
+        ],
+        "house": {
+          "chamberCode": "dail",
+          "chamberType": "house",
+          "houseCode": "dail",
+          "houseNo": "34",
+          "showAs": "34th D\u00e1il",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/house\/dail\/34"
+        },
+        "progressStage": 3,
+        "showAs": "Committee Stage",
+        "stageCompleted": true,
+        "stageOutcome": null,
+        "stageURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-stage\/3",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/stage\/dail\/3"
+      }
+    },
+    {
+      "event": {
+        "chamber": {
+          "chamberCode": "dail",
+          "showAs": "D\u00e1il \u00c9ireann",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/dail"
+        },
+        "dates": [
+          {
+            "date": "2025-03-05"
+          }
+        ],
+        "house": {
+          "chamberCode": "dail",
+          "chamberType": "house",
+          "houseCode": "dail",
+          "houseNo": "34",
+          "showAs": "34th D\u00e1il",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/house\/dail\/34"
+        },
+        "progressStage": 4,
+        "showAs": "Report Stage",
+        "stageCompleted": true,
+        "stageOutcome": null,
+        "stageURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-stage\/4",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/stage\/dail\/4"
+      }
+    },
+    {
+      "event": {
+        "chamber": {
+          "chamberCode": "dail",
+          "showAs": "D\u00e1il \u00c9ireann",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/dail"
+        },
+        "dates": [
+          {
+            "date": "2025-03-05"
+          }
+        ],
+        "house": {
+          "chamberCode": "dail",
+          "chamberType": "house",
+          "houseCode": "dail",
+          "houseNo": "34",
+          "showAs": "34th D\u00e1il",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/house\/dail\/34"
+        },
+        "progressStage": 5,
+        "showAs": "Fifth Stage",
+        "stageCompleted": true,
+        "stageOutcome": null,
+        "stageURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-stage\/5",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/stage\/dail\/5"
+      }
+    },
+    {
+      "event": {
+        "chamber": {
+          "chamberCode": "seanad",
+          "showAs": "Seanad \u00c9ireann",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/seanad"
+        },
+        "dates": [
+          {
+            "date": "2025-03-26"
+          }
+        ],
+        "house": {
+          "chamberCode": "seanad",
+          "chamberType": "house",
+          "houseCode": "seanad",
+          "houseNo": "27",
+          "showAs": "27th Seanad",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/house\/seanad\/27"
+        },
+        "progressStage": 6,
+        "showAs": "Second Stage",
+        "stageCompleted": true,
+        "stageOutcome": null,
+        "stageURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-stage\/2",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/stage\/seanad\/2"
+      }
+    },
+    {
+      "event": {
+        "chamber": {
+          "chamberCode": "seanad",
+          "showAs": "Seanad \u00c9ireann",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/seanad"
+        },
+        "dates": [
+          {
+            "date": "2025-04-01"
+          }
+        ],
+        "house": {
+          "chamberCode": "seanad",
+          "chamberType": "house",
+          "houseCode": "seanad",
+          "houseNo": "27",
+          "showAs": "27th Seanad",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/house\/seanad\/27"
+        },
+        "progressStage": 7,
+        "showAs": "Committee Stage",
+        "stageCompleted": true,
+        "stageOutcome": null,
+        "stageURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-stage\/3",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/stage\/seanad\/3"
+      }
+    },
+    {
+      "event": {
+        "chamber": {
+          "chamberCode": "seanad",
+          "showAs": "Seanad \u00c9ireann",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/seanad"
+        },
+        "dates": [
+          {
+            "date": "2025-04-01"
+          }
+        ],
+        "house": {
+          "chamberCode": "seanad",
+          "chamberType": "house",
+          "houseCode": "seanad",
+          "houseNo": "27",
+          "showAs": "27th Seanad",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/house\/seanad\/27"
+        },
+        "progressStage": 8,
+        "showAs": "Report Stage",
+        "stageCompleted": false,
+        "stageOutcome": null,
+        "stageURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-stage\/4",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/stage\/seanad\/4"
+      }
+    },
+    {
+      "event": {
+        "chamber": {
+          "chamberCode": "seanad",
+          "showAs": "Seanad \u00c9ireann",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/house\/seanad"
+        },
+        "dates": [
+          {
+            "date": "2025-04-10"
+          }
+        ],
+        "house": {
+          "chamberCode": "seanad",
+          "chamberType": "house",
+          "houseCode": "seanad",
+          "houseNo": "27",
+          "showAs": "27th Seanad",
+          "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/house\/seanad\/27"
+        },
+        "progressStage": 9,
+        "showAs": "Fifth Stage",
+        "stageCompleted": true,
+        "stageOutcome": null,
+        "stageURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-stage\/5",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/stage\/seanad\/5"
+      }
+    },
+    {
+      "event": {
+        "chamber": null,
+        "dates": [
+          {
+            "date": "2025-04-15"
+          }
+        ],
+        "house": null,
+        "progressStage": 10,
+        "showAs": "Enacted",
+        "stageCompleted": true,
+        "stageOutcome": "Enacted",
+        "stageURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-stage\/enacted",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/stage\/oireachtas\/enacted"
+      }
+    }
+  ],
+  "status": "Enacted",
+  "statusURI": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/def\/bill-status\/enacted",
+  "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97",
+  "versions": [
+    {
+      "version": {
+        "date": "2025-04-15",
+        "docType": "act",
+        "formats": {
+          "pdf": {
+            "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/act\/2025\/3\/eng\/enacted\/a0325.pdf"
+          },
+          "xml": null
+        },
+        "lang": "eng",
+        "showAs": "Financial Services and Pensions Ombudsman (Amendment) Act 2025",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/act\/2025\/3\/eng\/enacted"
+      }
+    },
+    {
+      "version": {
+        "date": "2025-03-05",
+        "docType": "bill",
+        "formats": {
+          "pdf": {
+            "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/eng\/ver_a\/b97a23d.pdf"
+          },
+          "xml": null
+        },
+        "lang": "eng",
+        "showAs": "As passed by D\u00e1il \u00c9ireann",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/eng\/ver_a"
+      }
+    },
+    {
+      "version": {
+        "date": "2023-12-19",
+        "docType": "bill",
+        "formats": {
+          "pdf": {
+            "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/eng\/initiated\/b9723d.pdf"
+          },
+          "xml": null
+        },
+        "lang": "eng",
+        "showAs": "As Initiated",
+        "uri": "https:\/\/data.oireachtas.ie\/ie\/oireachtas\/bill\/2023\/97\/eng\/initiated"
+      }
+    }
+  ]
+}
