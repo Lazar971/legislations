@@ -1,5 +1,6 @@
 import type { Bill } from '../types/legislations.ts';
 import {
+	IconButton,
 	Table,
 	TableBody,
 	TableCell,
@@ -7,8 +8,13 @@ import {
 	TableFooter,
 	TableHead,
 	TablePagination,
-	TableRow
+	TableRow,
+	Tooltip
 } from '@mui/material';
+
+import VisibilityIcon from '@mui/icons-material/Visibility';
+import { useState } from 'react';
+import { BillDetailsModal } from './BillDetailsModal.tsx';
 
 interface Props {
 	bills: Bill[];
@@ -24,9 +30,10 @@ interface Props {
 const SIZE_OPTIONS = [10, 20, 50];
 
 export function BIllsTable(props: Props) {
-
+	const [selectedBill, setSelectedBill] = useState<Bill | undefined>(undefined);
 	return (
 		<TableContainer>
+			<BillDetailsModal bill={selectedBill} onClose={() => setSelectedBill(undefined)} />
 			<Table sx={{ width: '100%' }}>
 				<TableHead>
 					<TableRow>
@@ -46,7 +53,13 @@ export function BIllsTable(props: Props) {
 									<TableCell>{bill.billType}</TableCell>
 									<TableCell>{bill.status}</TableCell>
 									<TableCell>{getSponsorName(bill)}</TableCell>
-									<TableCell>{bill.billNo}</TableCell>
+									<TableCell>
+										<Tooltip title={'Details'}>
+											<IconButton onClick={() => setSelectedBill(bill)}>
+												<VisibilityIcon />
+											</IconButton>
+										</Tooltip>
+									</TableCell>
 								</TableRow>
 							);
 						})
