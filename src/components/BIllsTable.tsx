@@ -13,8 +13,12 @@ import {
 } from '@mui/material';
 
 import VisibilityIcon from '@mui/icons-material/Visibility';
+import FavoriteOutlinedIcon from '@mui/icons-material/FavoriteBorderOutlined';
+import FavoriteIcon from '@mui/icons-material/Favorite';
 import { useState } from 'react';
 import { BillDetailsModal } from './BillDetailsModal.tsx';
+import { useFavoriteBillsContext } from '../context/favorite-bills.context.ts';
+import { useUpdateBillFavoriteStatus } from '../hooks/bills/query.ts';
 
 interface Props {
 	bills: Bill[];
@@ -59,6 +63,7 @@ export function BIllsTable(props: Props) {
 												<VisibilityIcon />
 											</IconButton>
 										</Tooltip>
+										<FavoriteButton bill={bill} />
 									</TableCell>
 								</TableRow>
 							);
@@ -91,4 +96,32 @@ export function BIllsTable(props: Props) {
 function getSponsorName(bill: Bill): string {
 	const sponsor = bill.sponsors.find(sponsor => sponsor.sponsor.isPrimary);
 	return sponsor?.sponsor.as.showAs || sponsor?.sponsor.by.showAs || '';
+}
+
+interface FavoriteButtonProps {
+	bill: Bill;
+}
+
+function FavoriteButton(props: FavoriteButtonProps) {
+	const { bills, onChange } = useFavoriteBillsContext();
+	const billIsContained = bills.includes(props.bill);
+	const { mutateAsync } = useUpdateBillFavoriteStatus(props.bill.billNo);
+
+	const onChangeStatus = async () => {
+		const favorite = await mutateAsync(!billIsContained);
+		onChange(props.bill, favorite);
+	};
+
+	return (
+		<Tooltip title={billIsContained ? 'un-favorite' : 'Favorite'}>
+			<IconButton onClick={onChangeStatus}>
+				{
+					billIsContained && <FavoriteIcon />
+				}
+				{
+					!billIsContained && <FavoriteOutlinedIcon />
+				}
+			</IconButton>
+		</Tooltip>
+	);
 }
