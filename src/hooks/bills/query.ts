@@ -20,11 +20,11 @@ export function useGetBillsQuery(params?: GetBillsParams) {
 	});
 }
 
-export function useUpdateBillFavoriteStatus(billNo: string) {
+export function useUpdateBillFavoriteStatus() {
 	return useMutation({
-		mutationFn: async (favorite: boolean) => {
-			console.log(`Bill with no: ${billNo} is set to ${favorite ? 'favorite' : 'not favorite'}`);
-			return favorite;
+		mutationFn: async (val: { billNo: string, favorite: boolean }) => {
+			console.log(`Bill with no: ${val.billNo} is set to ${val.favorite ? 'favorite' : 'not favorite'}`);
+			return val.favorite;
 		}
 	});
 }

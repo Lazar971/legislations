@@ -18,7 +18,6 @@ import FavoriteIcon from '@mui/icons-material/Favorite';
 import { useState } from 'react';
 import { BillDetailsModal } from './BillDetailsModal.tsx';
 import { useFavoriteBillsContext } from '../context/favorite-bills.context.ts';
-import { useUpdateBillFavoriteStatus } from '../hooks/bills/query.ts';
 
 interface Props {
 	bills: Bill[];
@@ -105,11 +104,9 @@ interface FavoriteButtonProps {
 function FavoriteButton(props: FavoriteButtonProps) {
 	const { bills, onChange } = useFavoriteBillsContext();
 	const billIsContained = bills.includes(props.bill);
-	const { mutateAsync } = useUpdateBillFavoriteStatus(props.bill.billNo);
 
 	const onChangeStatus = async () => {
-		const favorite = await mutateAsync(!billIsContained);
-		onChange(props.bill, favorite);
+		await onChange(props.bill, !billIsContained);
 	};
 
 	return (

@@ -3,7 +3,7 @@ import type { Bill } from '../types/legislations.ts';
 
 export interface FavoriteBillsContextType {
 	bills: Bill[],
-	onChange: (bill: Bill, favorite: boolean) => void,
+	onChange: (bill: Bill, favorite: boolean) => Promise<void>,
 }
 
 export const FavoriteBillsContext = createContext<FavoriteBillsContextType | null>(null);
