@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { beforeEach, describe, expect, it, type Mock, vi } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { BIllsTable } from '../../src/components/BIllsTable';
 import billJson from '../test-data/bill.json';
@@ -9,7 +9,7 @@ const fakeBill = billJson as Bill;
 
 // Mock components
 vi.mock('../../src/components/BillDetailsModal', () => ({
-	BillDetailsModal: ({ bill }: any) => (
+	BillDetailsModal: ({ bill }: never) => (
 		<div data-testid='modal'>{bill ? 'Modal Open' : 'Modal Closed'}</div>
 	)
 }));
@@ -26,7 +26,7 @@ vi.mock('../../src/context/favorite-bills.context', () => ({
 describe('BillsTable Component', () => {
 	beforeEach(() => {
 		vi.clearAllMocks();
-		(useFavoriteBillsContext as any).mockReturnValue(favoriteBillsMock);
+		(useFavoriteBillsContext as unknown as Mock).mockReturnValue(favoriteBillsMock);
 	});
 
 	it('renders bill data in table', () => {
