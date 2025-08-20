@@ -1,5 +1,5 @@
 import { createContext, useContext } from 'react';
-import type { Bill } from '@type/bills';
+import type { Bill } from '@type/bills.ts';
 
 export interface FavoriteBillsContextType {
 	bills: Bill[];

@@ -4,8 +4,8 @@ import { Header } from '@components/layout/header.tsx';
 import { Route, Routes } from 'react-router';
 import { lazy, Suspense } from 'react';
 
-const BillSearchPage = lazy(() => import('@pages/bill-search.page'));
-const FavoriteBillsPage = lazy(() => import('@pages/favorite-bills.page'));
+const BillSearchPage = lazy(() => import('@pages/bill-search.page.tsx'));
+const FavoriteBillsPage = lazy(() => import('@pages/favorite-bills.page.tsx'));
 
 const ContentSx: SxProps<Theme> = { paddingTop: 3 };
 

@@ -19,7 +19,7 @@ import { TableSkeleton } from '@components/table/table-skeleton.tsx';
 import { BillStatusChip } from '@components//bill/bill-status-chip.tsx';
 import { PAGINATION_SIZE_OPTIONS } from '@utils/constants.ts';
 import { getBillSponsorName } from '@utils/bills.utils.ts';
-import { FavoriteBillButton } from './favorite-bill-button';
+import { FavoriteBillButton } from './favorite-bill-button.tsx';
 import { TableSx } from './bills-table.styles.ts';
 import type { Bill } from '@type/bills.ts';
 
