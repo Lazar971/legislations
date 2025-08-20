@@ -2,16 +2,14 @@ import { beforeEach, describe, expect, it, type Mock, vi } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { BillsTable } from '../../src/components/BillsTable';
 import billJson from '../test-data/bill.json';
-import { useFavoriteBillsContext } from '../../src/context/favorite-bills.context';
+import { useFavoriteBillsContext } from '../../src/context/favorite-bills/favorite-bills.context';
 import { type Bill } from '../../src/types/legislations';
 
 const fakeBill = billJson as Bill;
 
 // Mock components
 vi.mock('../../src/components/BillDetailsModal', () => ({
-	BillDetailsModal: ({ bill }: never) => (
-		<div data-testid='modal'>{bill ? 'Modal Open' : 'Modal Closed'}</div>
-	)
+	BillDetailsModal: ({ bill }: never) => <div data-testid="modal">{bill ? 'Modal Open' : 'Modal Closed'}</div>
 }));
 
 const favoriteBillsMock = {
@@ -71,5 +69,4 @@ describe('BillsTable Component', () => {
 		fireEvent.click(favoriteBtn);
 		expect(favoriteBillsMock.onChange).toHaveBeenCalled();
 	});
-
 });

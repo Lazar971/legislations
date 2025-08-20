@@ -1,11 +1,11 @@
-import type { BillStatus } from '../types/legislations.ts';
+import type { BillStatus } from '@type/bills.ts';
 import { Chip } from '@mui/material';
 
 interface Props {
 	status: BillStatus;
 }
 
-type Color = Parameters<typeof Chip>[0]['color']
+type Color = Parameters<typeof Chip>[0]['color'];
 
 const STATUS_COLOR_MAP: Partial<Record<BillStatus, Color>> = {
 	Current: 'primary',
@@ -17,8 +17,5 @@ const STATUS_COLOR_MAP: Partial<Record<BillStatus, Color>> = {
 };
 
 export function BillStatusChip(props: Props) {
-
-	return (
-		<Chip color={STATUS_COLOR_MAP[props.status]} label={props.status} />
-	);
+	return <Chip color={STATUS_COLOR_MAP[props.status]} label={props.status} />;
 }

@@ -1,24 +1,12 @@
-import type { Bill } from '../types/legislations.ts';
-import {
-	Box,
-	Dialog,
-	DialogContent,
-	DialogTitle,
-	type SxProps,
-	Tab,
-	Tabs,
-	type Theme,
-	Typography
-} from '@mui/material';
+import { Box, Dialog, DialogContent, DialogTitle, Tab, Tabs, Typography } from '@mui/material';
 import { useState } from 'react';
+import { ContentSx, SectionTitleSx } from './bill-detail.styles.ts';
+import type { Bill } from '@type/bills.ts';
 
 interface Props {
 	bill?: Bill;
 	onClose?: () => void;
 }
-
-const ContentSx: SxProps<Theme> = { paddingTop: 2 };
-const SectionTitleSx: SxProps<Theme> = { fontWeight: 'bold' };
 
 const SECTIONS = {
 	english: {
@@ -26,7 +14,9 @@ const SECTIONS = {
 		renderContent: (bill: Bill) => {
 			return (
 				<Box>
-					<Typography sx={SectionTitleSx} variant='body1'>{bill.shortTitleEn}</Typography>
+					<Typography sx={SectionTitleSx} variant="body1">
+						{bill.shortTitleEn}
+					</Typography>
 
 					<Typography dangerouslySetInnerHTML={{ __html: bill.longTitleEn }} />
 				</Box>
@@ -38,7 +28,9 @@ const SECTIONS = {
 		renderContent: (bill: Bill) => {
 			return (
 				<Box>
-					<Typography sx={SectionTitleSx} variant='body1'>{bill.shortTitleGa}</Typography>
+					<Typography sx={SectionTitleSx} variant="body1">
+						{bill.shortTitleGa}
+					</Typography>
 					<Typography dangerouslySetInnerHTML={{ __html: bill.longTitleGa }} />
 				</Box>
 			);
@@ -55,19 +47,18 @@ export function BillDetailsModal(props: Props) {
 			<DialogTitle>Bill details</DialogTitle>
 			<DialogContent>
 				<Box>
-					<Tabs value={selectedSection} onChange={(_, newValue) => {
-						setSelectedSection(newValue);
-					}}>
+					<Tabs
+						value={selectedSection}
+						onChange={(_, newValue) => {
+							setSelectedSection(newValue);
+						}}
+					>
 						{Object.keys(SECTIONS).map((key) => {
-							return (
-								<Tab value={key} label={SECTIONS[key as Section].tabLabel} />
-							);
+							return <Tab value={key} label={SECTIONS[key as Section].tabLabel} />;
 						})}
 					</Tabs>
 				</Box>
-				{props.bill && <Box sx={ContentSx}>
-					{SECTIONS[selectedSection].renderContent(props.bill)}
-				</Box>}
+				{props.bill && <Box sx={ContentSx}>{SECTIONS[selectedSection].renderContent(props.bill)}</Box>}
 			</DialogContent>
 		</Dialog>
 	);

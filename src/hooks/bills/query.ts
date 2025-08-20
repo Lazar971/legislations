@@ -1,6 +1,7 @@
 import { useMutation, useQuery } from '@tanstack/react-query';
-import type { BillStatus, LegislationResult } from '../../types/legislations.ts';
+import type { LegislationResult } from '@type/legislations.ts';
 import { ApiClient } from '../../api.ts';
+import type { BillStatus } from '@type/bills.ts';
 
 const KEY = 'legislations';
 
@@ -22,7 +23,7 @@ export function useGetBillsQuery(params?: GetBillsParams) {
 
 export function useUpdateBillFavoriteStatus() {
 	return useMutation({
-		mutationFn: async (val: { billNo: string, favorite: boolean }) => {
+		mutationFn: async (val: { billNo: string; favorite: boolean }) => {
 			console.log(`Bill with no: ${val.billNo} is set to ${val.favorite ? 'favorite' : 'not favorite'}`);
 			return val.favorite;
 		}

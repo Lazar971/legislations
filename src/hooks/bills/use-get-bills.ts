@@ -1,7 +1,7 @@
 import { useGetBillsQuery } from './query.ts';
 import { useMemo } from 'react';
 import { useSearchParams } from 'react-router';
-import type { BillStatus } from '../../types/legislations.ts';
+import type { BillStatus } from '@type/bills.ts';
 
 export function useGetBills() {
 	const [params, setParams] = useSearchParams();
@@ -16,19 +16,19 @@ export function useGetBills() {
 	});
 	console.log(isLoading);
 	const bills = useMemo(() => {
-		return data?.results.map(r => r.bill) || [];
+		return data?.results.map((r) => r.bill) || [];
 	}, [data]);
 	const total = data?.head.counts.billCount ?? 0;
 
 	const onParamChange = (key: string, value: string) => {
-		setParams(searchParams => {
+		setParams((searchParams) => {
 			searchParams.set(key, value);
 			searchParams.set('page', '0');
 			return searchParams;
 		});
 	};
 	const onPageChange = (page: number) => {
-		setParams(searchParams => {
+		setParams((searchParams) => {
 			searchParams.set('page', `${page}`);
 			return searchParams;
 		});
