@@ -1,7 +1,10 @@
-import { Box, FormControl, InputLabel, MenuItem, Select } from '@mui/material';
+import { Box, FormControl, InputLabel, MenuItem, Select, type SxProps, type Theme } from '@mui/material';
 import { BILL_STATUSES, type BillStatus } from '../types/legislations.ts';
-import { BIllsTable } from '../components/BIllsTable.tsx';
+import { BillsTable } from '../components/BillsTable.tsx';
 import { useGetBills } from '../hooks/bills/useGetBills.ts';
+
+const SearchFieldSx: SxProps<Theme> = { minWidth: '140px' };
+const ContainerSx: SxProps<Theme> = { paddingBottom: 2 };
 
 export function BillSearchPage() {
 	const {
@@ -18,8 +21,8 @@ export function BillSearchPage() {
 
 	return (
 		<Box>
-			<Box sx={{ paddingBottom: 2 }}>
-				<FormControl sx={{ minWidth: '140px' }}>
+			<Box sx={ContainerSx}>
+				<FormControl sx={SearchFieldSx}>
 					<InputLabel id='bill-status'>Bill status</InputLabel>
 					<Select value={billStatus} onChange={(event) => {
 						onStatusChange(event.target.value as BillStatus);
@@ -32,19 +35,16 @@ export function BillSearchPage() {
 					</Select>
 				</FormControl>
 			</Box>
-			{
-				!isLoading && (
-					<BIllsTable bills={bills}
-								pagination={{
-									page,
-									size,
-									onPageChange,
-									count: total,
-									onSizeChange
-								}}
-					/>
-				)
-			}
+			<BillsTable bills={bills}
+						loading={isLoading}
+						pagination={{
+							page,
+							size,
+							onPageChange,
+							count: total,
+							onSizeChange
+						}}
+			/>
 		</Box>
 	);
 }

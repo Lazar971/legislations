@@ -1,5 +1,15 @@
 import type { Bill } from '../types/legislations.ts';
-import { Box, Dialog, DialogContent, DialogTitle, Tab, Tabs, Typography } from '@mui/material';
+import {
+	Box,
+	Dialog,
+	DialogContent,
+	DialogTitle,
+	type SxProps,
+	Tab,
+	Tabs,
+	type Theme,
+	Typography
+} from '@mui/material';
 import { useState } from 'react';
 
 interface Props {
@@ -7,13 +17,16 @@ interface Props {
 	onClose?: () => void;
 }
 
+const ContentSx: SxProps<Theme> = { paddingTop: 2 };
+const SectionTitleSx: SxProps<Theme> = { fontWeight: 'bold' };
+
 const SECTIONS = {
 	english: {
 		tabLabel: 'English title',
 		renderContent: (bill: Bill) => {
 			return (
 				<Box>
-					<Typography sx={{ fontWeight: 'bold' }} variant='body1'>{bill.shortTitleEn}</Typography>
+					<Typography sx={SectionTitleSx} variant='body1'>{bill.shortTitleEn}</Typography>
 
 					<Typography dangerouslySetInnerHTML={{ __html: bill.longTitleEn }} />
 				</Box>
@@ -25,7 +38,7 @@ const SECTIONS = {
 		renderContent: (bill: Bill) => {
 			return (
 				<Box>
-					<Typography sx={{ fontWeight: 'bold' }} variant='body1'>{bill.shortTitleGa}</Typography>
+					<Typography sx={SectionTitleSx} variant='body1'>{bill.shortTitleGa}</Typography>
 					<Typography dangerouslySetInnerHTML={{ __html: bill.longTitleGa }} />
 				</Box>
 			);
@@ -41,7 +54,7 @@ export function BillDetailsModal(props: Props) {
 		<Dialog open={!!props.bill} onClose={props.onClose}>
 			<DialogTitle>Bill details</DialogTitle>
 			<DialogContent>
-				<Box sx={{ display: 'flex', borderBottom: 1, borderColor: 'divider' }}>
+				<Box>
 					<Tabs value={selectedSection} onChange={(_, newValue) => {
 						setSelectedSection(newValue);
 					}}>
@@ -52,7 +65,7 @@ export function BillDetailsModal(props: Props) {
 						})}
 					</Tabs>
 				</Box>
-				{props.bill && <Box sx={{ paddingTop: 2 }}>
+				{props.bill && <Box sx={ContentSx}>
 					{SECTIONS[selectedSection].renderContent(props.bill)}
 				</Box>}
 			</DialogContent>

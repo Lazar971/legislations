@@ -1,9 +1,16 @@
 import { NavLink } from 'react-router';
-import { Box, Tab } from '@mui/material';
+import { Box, type SxProps, Tab, type Theme } from '@mui/material';
+
+const BoxSx: SxProps<Theme> = {
+	borderBottom: 1,
+	borderColor: 'divider',
+	display: 'flex',
+	justifyContent: 'center'
+};
 
 export function Header() {
 	return (
-		<Box sx={{ borderBottom: 1, borderColor: 'divider', display: 'flex', justifyContent: 'center' }}>
+		<Box sx={BoxSx}>
 			<NavLink to={'/'}>
 				<Tab label='Bills search' />
 			</NavLink>

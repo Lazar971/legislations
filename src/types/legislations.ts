@@ -19,12 +19,13 @@ export type BillStatus = typeof BILL_STATUSES[number];
 export interface Bill {
 	billNo: string;
 	billYear: string;
-	billType: string;
+	billType: 'Public' | 'Private' | string;
 	billTypeURI: string;
 	shortTitleEn: string;
 	shortTitleGa: string;
 	status: BillStatus;
 	sponsors: SponsorResult[];
+	uri: string;
 	longTitleEn: string;
 	longTitleGa: string;
 	method: string;

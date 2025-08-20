@@ -1,6 +1,8 @@
 import type { Bill } from '../types/legislations.ts';
 import {
+	Chip,
 	IconButton,
+	type SxProps,
 	Table,
 	TableBody,
 	TableCell,
@@ -9,6 +11,7 @@ import {
 	TableHead,
 	TablePagination,
 	TableRow,
+	type Theme,
 	Tooltip
 } from '@mui/material';
 
@@ -18,9 +21,12 @@ import FavoriteIcon from '@mui/icons-material/Favorite';
 import { useState } from 'react';
 import { BillDetailsModal } from './BillDetailsModal.tsx';
 import { useFavoriteBillsContext } from '../context/favorite-bills.context.ts';
+import { BillStatusChip } from './BillStatusChip.tsx';
+import { TableSkeleton } from './TableSkeleton.tsx';
 
 interface Props {
 	bills: Bill[];
+	loading?: boolean;
 	pagination?: {
 		size: number,
 		page: number,
@@ -30,14 +36,16 @@ interface Props {
 	};
 }
 
-const SIZE_OPTIONS = [10, 20, 50];
+const SIZE_OPTIONS = [10, 20, 50, 100];
+const TableSx: SxProps<Theme> = { width: '100%' };
 
-export function BIllsTable(props: Props) {
+export function BillsTable(props: Props) {
 	const [selectedBill, setSelectedBill] = useState<Bill | undefined>(undefined);
+
 	return (
 		<TableContainer>
 			<BillDetailsModal bill={selectedBill} onClose={() => setSelectedBill(undefined)} />
-			<Table sx={{ width: '100%' }}>
+			<Table sx={TableSx}>
 				<TableHead>
 					<TableRow>
 						<TableCell>Bill Number</TableCell>
@@ -49,16 +57,26 @@ export function BIllsTable(props: Props) {
 				</TableHead>
 				<TableBody>
 					{
-						props.bills.map(bill => {
+						props.loading && (
+							<TableSkeleton columns={5} rows={10} />
+						)
+					}
+					{
+						!props.loading && props.bills.map(bill => {
 							return (
-								<TableRow key={bill.billNo}>
+								<TableRow key={bill.uri}>
 									<TableCell>{bill.billNo}</TableCell>
-									<TableCell>{bill.billType}</TableCell>
-									<TableCell>{bill.status}</TableCell>
+									<TableCell>
+										<Chip label={bill.billType}
+											  color={bill.billType === 'Public' ? 'primary' : 'default'} />
+									</TableCell>
+									<TableCell>
+										<BillStatusChip status={bill.status} />
+									</TableCell>
 									<TableCell>{getSponsorName(bill)}</TableCell>
 									<TableCell>
 										<Tooltip title={'Details'}>
-											<IconButton onClick={() => setSelectedBill(bill)}>
+											<IconButton color='info' onClick={() => setSelectedBill(bill)}>
 												<VisibilityIcon />
 											</IconButton>
 										</Tooltip>
@@ -70,7 +88,7 @@ export function BIllsTable(props: Props) {
 					}
 				</TableBody>
 				{
-					props.pagination && (
+					!props.loading && props.pagination && (
 						<TableFooter>
 							<TableRow>
 								<TablePagination rowsPerPageOptions={SIZE_OPTIONS} count={props.pagination.count}
@@ -111,7 +129,7 @@ function FavoriteButton(props: FavoriteButtonProps) {
 
 	return (
 		<Tooltip title={billIsContained ? 'un-favorite' : 'Favorite'}>
-			<IconButton role='favorite-button' onClick={onChangeStatus}>
+			<IconButton color='error' role='favorite-button' onClick={onChangeStatus}>
 				{
 					billIsContained && <FavoriteIcon />
 				}

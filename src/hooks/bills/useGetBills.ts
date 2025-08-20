@@ -14,6 +14,7 @@ export function useGetBills() {
 		limit: size,
 		skip: size * page
 	});
+	console.log(isLoading);
 	const bills = useMemo(() => {
 		return data?.results.map(r => r.bill) || [];
 	}, [data]);
