@@ -12,6 +12,7 @@ export const LayoutSx: SxProps<Theme> = {
 	height: '100vh',
 	display: 'flex',
 	paddingTop: 3,
+	paddingBottom: 3,
 	paddingLeft: '10%',
 	paddingRight: '10%',
 	flexDirection: 'column',
