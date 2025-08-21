@@ -1,69 +1,62 @@
-# React + TypeScript + Vite
+# Legislations search app
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Web app for searching legislations and bills
 
-Currently, two official plugins are available:
+It consists of two pages:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Search page - searching through all legislations and showing paginated results
+- Favorites page - shows legislations marked as favorite
 
-## Expanding the ESLint configuration
+## Running the project
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+To run the project, first we need to install all dependencies:
 
-```js
-export default tseslint.config([
-	globalIgnores(['dist']),
-	{
-		files: ['**/*.{ts,tsx}'],
-		extends: [
-			// Other configs...
-
-			// Remove tseslint.configs.recommended and replace with this
-			...tseslint.configs.recommendedTypeChecked,
-			// Alternatively, use this for stricter rules
-			...tseslint.configs.strictTypeChecked,
-			// Optionally, add this for stylistic rules
-			...tseslint.configs.stylisticTypeChecked
-
-			// Other configs...
-		],
-		languageOptions: {
-			parserOptions: {
-				project: ['./tsconfig.node.json', './tsconfig.app.json'],
-				tsconfigRootDir: import.meta.dirname
-			}
-			// other options...
-		}
-	}
-]);
+```shell
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+When the dependencies are install we can run the project using
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x';
-import reactDom from 'eslint-plugin-react-dom';
-
-export default tseslint.config([
-	globalIgnores(['dist']),
-	{
-		files: ['**/*.{ts,tsx}'],
-		extends: [
-			// Other configs...
-			// Enable lint rules for React
-			reactX.configs['recommended-typescript'],
-			// Enable lint rules for React DOM
-			reactDom.configs.recommended
-		],
-		languageOptions: {
-			parserOptions: {
-				project: ['./tsconfig.node.json', './tsconfig.app.json'],
-				tsconfigRootDir: import.meta.dirname
-			}
-			// other options...
-		}
-	}
-]);
+```shell
+npm run dev
 ```
+
+## Project structure
+
+Project is divided in the following sections
+
+- Pages
+- Context
+- Components
+- Hooks
+- Types
+- Utils
+
+### Pages section
+
+Inside pages section, we have defined all top level components for each page.
+
+### Context
+
+Inside this section have defined all contexts used in our application as well as
+
+- Custom hooks for accessing context
+- Custom provider component
+
+### Components
+
+Here, we have defined all other components that are used in our application.
+Additionally, we have separated components into subsections such as table, modal, layout,...
+
+### Hooks
+
+Inside this section, we have defined hooks used in application.
+Hooks are divided based on entity they are working with
+
+### Types
+
+Type definitions used in app.
+
+### Utils
+
+Common utilities such as functions and constants used throughout the app.
